@@ -1,5 +1,3 @@
-# Development and Docker
-
 This page describes how to develop, build, and run the TP-Link Omada MCP server, including devcontainer and Docker usage.
 
 ---
