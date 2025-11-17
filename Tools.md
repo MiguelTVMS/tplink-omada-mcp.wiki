@@ -1,5 +1,3 @@
-# Tools
-
 This page documents all MCP tools exposed by the TP-Link Omada MCP server and the Omada APIs they rely on.
 
 All tools are registered in [`src/tools/index.ts`](../blob/main/src/tools/index.ts):
