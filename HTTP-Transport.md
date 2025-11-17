@@ -1,5 +1,3 @@
-# HTTP Transport
-
 This page describes the HTTP transport modes supported by the TP-Link Omada MCP server and how they map to MCP protocol versions.
 
 The server can run:
