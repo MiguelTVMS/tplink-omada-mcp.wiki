@@ -1,5 +1,3 @@
-# Configuration
-
 This page describes how to configure the TP-Link Omada MCP server via environment variables.
 
 The MCP server reads configuration from environment variables (or a `.env` file) into an `EnvironmentConfig` object defined in `src/config.ts`, validated with **Zod**, and then passed to:
