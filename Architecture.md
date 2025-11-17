@@ -1,5 +1,3 @@
-# Architecture
-
 This page describes the internal architecture of the TP-Link Omada MCP server.
 
 At a high level, the server consists of:
