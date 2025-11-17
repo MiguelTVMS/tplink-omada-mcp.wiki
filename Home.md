@@ -65,7 +65,7 @@ The server is implemented in **TypeScript** and can communicate with MCP clients
 
 ## Features
 
-From the main [README](../README.md):
+From the main [README](../blob/main/README.md):
 
 - OAuth client-credentials authentication with automatic token refresh
 - Tools for retrieving sites, network devices, and connected clients
